@@ -1,0 +1,8 @@
+{
+  "geos": [
+    "US"
+  ],
+  "hours": "24",
+  "includeNews": true,
+  "maxItems": 20
+}

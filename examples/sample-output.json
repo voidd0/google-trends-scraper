@@ -1,0 +1,83 @@
+[
+  {
+    "trend": "seahawks vs eagles",
+    "geo": "US",
+    "geoName": "United States",
+    "position": 1,
+    "searchVolume": 1000000,
+    "searchVolumeText": "1M+",
+    "increasePercent": 1000,
+    "startedAt": "2026-12-19T04:30:00Z",
+    "endedAt": null,
+    "active": true,
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "relatedQueries": [
+      "seahawks vs eagles",
+      "seahawks vs philadelphia eagles",
+      "eagles vs seahawks",
+      "nfl standings eagles",
+      "nfl standings seahawks"
+    ],
+    "news": [],
+    "trendUrl": "https://trends.google.com/trends/explore?q=seahawks%20vs%20eagles&date=now%201-d&geo=US&hl=en-US",
+    "hours": 24,
+    "scrapedAt": "2026-12-20T02:42:39Z"
+  },
+  {
+    "trend": "texas tech vs miami fl",
+    "geo": "US",
+    "geoName": "United States",
+    "position": 2,
+    "searchVolume": 500000,
+    "searchVolumeText": "500K+",
+    "increasePercent": 1000,
+    "startedAt": "2026-12-19T23:30:00Z",
+    "endedAt": null,
+    "active": true,
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "relatedQueries": [
+      "texas tech vs miami fl",
+      "miami vs texas tech",
+      "texas tech football",
+      "miami football",
+      "texas tech vs miami"
+    ],
+    "news": [],
+    "trendUrl": "https://trends.google.com/trends/explore?q=texas%20tech%20vs%20miami%20fl&date=now%201-d&geo=US&hl=en-US",
+    "hours": 24,
+    "scrapedAt": "2026-12-20T02:42:39Z"
+  },
+  {
+    "trend": "bears",
+    "geo": "US",
+    "geoName": "United States",
+    "position": 3,
+    "searchVolume": 500000,
+    "searchVolumeText": "500K+",
+    "increasePercent": 1000,
+    "startedAt": "2026-12-20T01:00:00Z",
+    "endedAt": null,
+    "active": true,
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "relatedQueries": [
+      "bears",
+      "bills",
+      "chicago bears vs buffalo bills",
+      "bears game",
+      "bills game"
+    ],
+    "news": [],
+    "trendUrl": "https://trends.google.com/trends/explore?q=bears&date=now%201-d&geo=US&hl=en-US",
+    "hours": 24,
+    "scrapedAt": "2026-12-20T02:42:39Z"
+  }
+]
